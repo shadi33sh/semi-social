@@ -1,0 +1,63 @@
+[
+    {
+      "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum exercitationem nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.doloremque culpa, velcum exercitationem nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.doloremque culpa, velcum exercitationem nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam., velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.",
+      "user": {
+        "name": "Shadi Alatwani",
+        "username": "@shadialatwani",
+        "image": "userImage"
+      },
+      "Image": "",
+      "likes": 41,
+      "comments": 812,
+      "favorits": 34
+    },
+    {
+      "content": "Test Image sit perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.",
+      "Image": "/_next/static/media/photo.3aefb636.jpg",
+      "user": {
+        "name": "Shadi Alatwani",
+        "username": "@shadialatwani",
+        "image": "userImage"
+      },
+      "likes": 41,
+      "comments": 812,
+      "favorits": 34
+    },
+    {
+      "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum exercitationem nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.nisi perferendis voluptatum inventore accusamus doloremque culpa, velit est magni eligendi itaque nemo amet dolorem at ipsum? Repudiandae, totam.",
+      "user": {
+        "name": "Shadi Alatwani",
+        "username": "@shadialatwani",
+        "image": "userImage"
+      },
+      "Image": "",
+      "likes": 41,
+      "comments": 812,
+      "favorits": 34
+    },
+    {
+      "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum exercitationem nisi",
+      "Image": "/_next/static/media/wallpaperflare.2a2104a9.png",
+      "user": {
+        "name": "Shadi Alatwani",
+        "username": "@shadialatwani",
+        "image": "userImage"
+      },
+      "likes": 41,
+      "comments": 812,
+      "favorits": 34
+    },
+    {
+      "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus cum exercitationem nisi",
+      "Image": "/_next/static/media/wallpaperflare.2a2104a9.png",
+      "user": {
+        "name": "Shadi Alatwani",
+        "username": "@shadialatwani",
+        "image": "userImage"
+      },
+      "likes": 41,
+      "comments": 812,
+      "favorits": 34
+    }
+  ]
+  
